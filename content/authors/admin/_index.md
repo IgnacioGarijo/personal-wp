@@ -20,7 +20,7 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: Phd Student / Research Assistant
+role: Phd Student / Junior Policy Analyst
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
@@ -74,7 +74,7 @@ education:
       GPA: 9.36/10
 
 work:
-  - position: Research Assistant
+  - position: Junior Policy Analyst
     company_name: AIReF (Independent Authority for Fiscal Responsibility – Spain)
     company_url: 'https://www.airef.es/es'
     company_logo: 'logos/airef.png'
