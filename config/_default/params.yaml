@@ -14,7 +14,7 @@ marketing:
     site_type: Person
     local_business_type: ''
     org_name: 'Ignacio Garijo Campos'
-    description: "Web personal de Ignacio Garijo Campos, economista e investigador"
+    description: "Personal website of Ignacio Garijo Campos, PhD candidate in Economics at Universidad Loyola Andalucia and policy analyst at AIReF, focused on applied microeconometrics, labor economics, and public policy."
     twitter: 'Ignacio_Garijo'
   analytics:
     google_analytics: ''
@@ -40,7 +40,7 @@ header:
 # Site footer
 footer:
   copyright:
-    notice: '© {year} Me. This work is licensed under {license}'
+    notice: '© {year} Ignacio Garijo Campos. This work is licensed under {license}'
     license:
       enable: true
       allow_derivatives: false

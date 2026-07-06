@@ -1,0 +1,57 @@
+{{ if or .IsHome (eq .Section "authors") }}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Ignacio Garijo Campos",
+    "givenName": "Ignacio",
+    "familyName": "Garijo Campos",
+    "url": "https://ignaciogarijo.github.io/",
+    "image": "https://ignaciogarijo.github.io/author/ignacio-garijo-campos/avatar.jpg",
+    "jobTitle": [
+      "PhD Candidate in Economics",
+      "Policy Analyst"
+    ],
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Autoridad Independiente de Responsabilidad Fiscal (AIReF)",
+      "url": "https://www.airef.es/es"
+    },
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "Universidad Loyola Andalucia",
+      "url": "https://www.uloyola.es/"
+    },
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Sciences Po",
+        "url": "https://www.sciencespo.fr/"
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Universidad Loyola Andalucia",
+        "url": "https://www.uloyola.es/"
+      }
+    ],
+    "knowsAbout": [
+      "Applied microeconometrics",
+      "Labor economics",
+      "Fiscal economics",
+      "Income inequality",
+      "Social mobility",
+      "Causal inference",
+      "Public policy analysis"
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/in/ignaciogarijo",
+      "https://github.com/IgnacioGarijo",
+      "https://twitter.com/Ignacio_Garijo",
+      "https://loyolabehlab.org/members/ignacio-garijo-campos/"
+    ]
+  }
+}
+</script>
+{{ end }}

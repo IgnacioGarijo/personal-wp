@@ -4,9 +4,9 @@
 # This file is formatted using YAML syntax - learn more at https://learnxinyminutes.com/docs/yaml/
 
 # Website name
-title: Ignacio
+title: Ignacio Garijo Campos
 # Website URL
-baseURL: 'https://example.com/'
+baseURL: 'https://ignaciogarijo.github.io/'
 
 ############################
 ## LANGUAGE
