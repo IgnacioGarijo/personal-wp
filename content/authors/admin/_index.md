@@ -20,7 +20,7 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: Phd Student / Junior Policy Analyst
+role: Policy Analyst / Phd Student
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
@@ -48,7 +48,6 @@ interests:
   - Labor Economics
   - Fiscal Economics
   - Income inequality and social mobility
-  - Causal inference
 
 education:
   - area: PhD Econ.
@@ -74,14 +73,14 @@ education:
       GPA: 9.36/10
 
 work:
-  - position: Junior Policy Analyst
+  - position: Policy Analyst
     company_name: AIReF (Independent Authority for Fiscal Responsibility – Spain)
     company_url: 'https://www.airef.es/es'
     company_logo: 'logos/airef.png'
     date_start: 2024-10-24
     date_end: 
     summary: |2-
-      I work in the Public Spending Evaluation Division, where we provide public policy evaluations to Spain’s national and regional authorities. I support senior researchers in their work, contributing across all levels — from methodology and programming to data analysis and policy insights.
+      I work in the Public Spending Evaluation Division, where we provide public policy evaluations to Spain’s national and regional authorities. My job involves designing projects, working with microdata, carrying out descriptive analysis, designing and conducting counterfactual analyses, creating tools for results visualization, like dashboards or interactive figures, and drafting the results into a report.
 
   - position: Data Replicator at The Economic Journal and The Econometrics Journal
     company_name: Royal Economic Society
@@ -212,8 +211,8 @@ awards:
 
 ## About Me
 
-Hello! My name is Ignacio Garijo Campos. I was born in the south of Spain, in the beautiful city of Sevilla, where I currently live after spending a couple of years studying abroad in Paris (Sciences Po School of Research), fully funded by the Ramón Areces scholarship. I am a PhD candidate at Universidad Loyola Andalucía, where I conduct research in applied microeconometrics, focusing on labor, education, and public econ. I also work at AIReF, the Spanish government agency responsible for supporting national and regional authorities through public policy analysis.
+Hello! My name is Ignacio Garijo Campos. I was born in the south of Spain, in the beautiful city of Sevilla, where I studied a double bachelors in Economics and International Relations. Later, I spent a couple of years in Paris studying the MRes in Econ. at Sciences Po School of Research, fully funded by the Ramón Areces scholarship. Now, I work for the Spanish independent government agency responsible for supporting national and regional authorities through public policy analysis (AIReF), as a research analyst. At the same time, I am a PhD candidate at Universidad Loyola Andalucía, where I conduct research in applied microeconometrics, focusing on labor, education, and public econ.
 
-I am passionate about data analysis and all things related to public economics. With a strong research-oriented background, my goal is to work with institutions that conduct policy analysis and provide evidence-based insights to help decision-makers. I mostly code in R, though I also use Stata and have beginner-level experience with Python.  I am a little nerdy about dataviz, so you will probably find me spending a little too long choosing colors for my graphs or making interactive .html presentations with quarto markdown.
+I am passionate about data analysis and all things related to public economics. With a strong research-oriented background, my goal is to work with institutions that conduct policy analysis and provide evidence-based insights to help decision-makers. I mostly code in R, though I also have knowledge in Stata and have beginner-level experience with Python. I am a little nerdy about dataviz, so you will probably find me spending a little too long choosing colors for my graphs or making interactive .html presentations with quarto markdown.
 
-Spanish is my native language, but I am also proficient in English and French at a professional level, so feel free to reach out in whichever language you're most comfortable with.
+Spanish is my native language, but I am also proficient in English and French at a professional level, so feel free to reach out in whichever language you’re most comfortable with.

@@ -11,11 +11,20 @@ design:
 sections:
   - block: collection
     content:
-      title: "PhD projects"
-      text: "As for today, this is what I believe the three chapters of my thesis will be:"
+      title: "Research projects"
       filters:
         folders:
           - project
+    design:
+      view: article-grid
+      fill_image: false
+      columns: 3
+  - block: collection
+    content:
+      title: "Other projects"
+      filters:
+        folders:
+          - otherproject
     design:
       view: article-grid
       fill_image: false
